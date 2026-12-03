@@ -19,7 +19,6 @@ CloudAPI is a small JSON REST API with three GET endpoints. It was developed and
 
 ## Architecture
 
-![CloudAPI architecture](cloudapi_architecture.png)
 
 Request flow:
 
